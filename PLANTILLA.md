@@ -1,83 +1,85 @@
-🧩 CTF: <Nombre del desafío>
+# 🧩 CTF – <Nombre del desafío>
 
-Plataforma: (Hackrocks / HTB / THM / etc)
-Categoría: (Web / Crypto / Reversing / Forensics / OSINT / Misc)
-Dificultad: (si aplica)
-Estado: En proceso / Completado
+**Plataforma:** Hackrocks / HTB / THM / PicoCTF / etc  
+**Categoría:** Web / Crypto / Reversing / Forensics / OSINT / Misc  
+**Dificultad:** (si aplica)  
+**Estado:** En proceso / Completado  
 
-🎯 Objetivo
+---
 
-Descripción breve del desafío y qué se espera lograr.
-(qué hace el binario, la app o el escenario, sin spoilers).
+## 🎯 Objetivo
 
-🔍 Análisis inicial
+Descripción breve del desafío y qué se espera lograr, sin spoilers.
+Qué tipo de problema es (binario, web app, tráfico, cifrado, etc).
 
-Tipo de archivo / servicio
+---
 
-Información relevante inicial (file, strings, web, etc)
+## 🔍 Análisis inicial
 
-Hipótesis iniciales
+- Tipo de archivo / servicio
+- Información inicial relevante (file, strings, headers, endpoints, etc)
+- Hipótesis iniciales sobre el funcionamiento
 
-🧪 Metodología
+---
 
-Pasos seguidos durante el análisis:
+## 🧪 Metodología
 
-Enumeración inicial
+Proceso seguido durante la resolución:
 
-Análisis estático / dinámico
+1. Enumeración inicial
+2. Análisis estático / dinámico
+3. Observación de comportamiento
+4. Identificación del vector principal
+5. Explotación / resolución
 
-Observación de comportamiento
+---
 
-Identificación del vector principal
+## 🛠️ Herramientas utilizadas
 
-Explotación / resolución
+- Herramienta: propósito concreto
+- Herramienta: qué permitió observar o descubrir
 
-🛠️ Herramientas utilizadas
+*(Los comandos completos se documentan en `analysis/`)*
 
-Herramienta 1 (para qué se usó)
+---
 
-Herramienta 2
+## 📜 Evidencia y comandos clave
 
-Comandos relevantes documentados en analysis/
+Comandos relevantes utilizados:
 
-📜 Evidencia y comandos clave
-
-Ejemplos de comandos críticos utilizados:
-
+```
 comando --ejemplo
+```
+Explicación breve de:
 
+- Qué hace?
+- Qué información aportó?
 
-Salida relevante o explicación del resultado.
+## 🧠 Resolución
 
-🧠 Resolución
+Descripción clara del razonamiento final:
 
-Explicación clara de cómo se llegó a la solución:
+- Qué se descubrió?
+- Por qué funcionó?
+- Qué detalle fue clave para avanzar?
 
-Qué se descubrió
+## 🧩 Resultado
 
-Por qué funcionó
+- Flag / mensaje obtenido (si aplica)
+- Método de reconstrucción o extracción
 
-Qué información fue clave
+## 📚 Aprendizajes
 
-🧩 Resultado
+* Conceptos nuevos aprendidos
+* Errores o caminos incorrectos
+* Qué se haría distinto la próxima vez
 
-Flag / mensaje obtenido (si corresponde)
+## 📌 Notas finales
 
-Forma de reconstrucción (si aplica)
+- Observaciones personales, ideas para profundizar o temas a investigar.
 
-📚 Aprendizajes
+## 📁 Estructura del directorio
 
-Conceptos nuevos aprendidos
-
-Errores cometidos
-
-Qué mejorarías en un próximo desafío
-
-📌 Notas finales
-
-Observaciones personales, dudas pendientes o ideas para profundizar.
-
-💡 Estructura recomendada del directorio
 ctf-nombre/
 ├── README.md
 ├── analysis/
