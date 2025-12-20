@@ -1,5 +1,10 @@
-## DNS Exfiltration
+# Notes / Techniques
 
-- Exfiltración de datos usando consultas DNS
-- Técnica común en malware y C2
-- Dificil de bloquear en redes corporativas
+Este archivo se utiliza para anotar técnicas, patrones o ideas
+identificadas durante el análisis del CTF.
+
+Ejemplos:
+- Técnicas de exfiltración
+- Patrones de ofuscación
+- Comportamientos sospechosos
+- Ideas para investigar luego
