@@ -1,7 +1,5 @@
-# Ignorar todo por defecto
 */
-
-# Permitir archivos base del repo
 !README.md
-!PLANTILLA.md
+!ctf-template/
+!ctf-template/**
 !.gitignore
